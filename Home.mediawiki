@@ -1,1 +1,3 @@
-Welcome to the xjdhdr-random-code wiki!
+This wiki shall be a repository for any wiki articles I feel like publishing.
+
+ATM, it only contains the database for my [http://www.nexusmods.com/oblivion/mods/37684/? Plugin Resources] mod that I formerly had on [http://www.oblivionmodwiki.com/index.php?title=Main_Page the Oblivion Mods wiki]. 
