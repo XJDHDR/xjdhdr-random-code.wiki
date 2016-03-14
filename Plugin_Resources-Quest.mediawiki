@@ -19,24 +19,21 @@ If you are still confused by what you need to do, I would recommend taking a loo
 |-
 | XJPRQuest0001
 | No
-| 
-*'''Permanent Effects from Quest Items fix.esp''' in [http://www.nexusmods.com/oblivion/mods/25895/? Permanent Effect from Quest Items fix] by XJDHDR 
+| *'''Permanent Effects from Quest Items fix.esp''' in [http://www.nexusmods.com/oblivion/mods/25895/? Permanent Effect from Quest Items fix] by XJDHDR 
 *'''Permanent Effects from Quest Items fix - SI.esp''' in [http://www.nexusmods.com/oblivion/mods/25895/? Permanent Effect from Quest Items fix] by XJDHDR
 |-
 | XJPRQuest0002
 | No
-| 
-*'''CombatFPSOptimizer.esp''' in [http://www.nexusmods.com/oblivion/mods/37983/? Combat FPS Optimizer Updated Mergable] by Dieterweb, Zenball and XJDHDR
+| *'''CombatFPSOptimizer.esp''' in [http://www.nexusmods.com/oblivion/mods/37983/? Combat FPS Optimizer Updated Mergable] by Dieterweb, Zenball and XJDHDR
 |-
 | XJPRQuest0003
 | No
-| 
-*'''PlaySpecial - OBSE and SoundCommands Required.esp''' in [http://www.nexusmods.com/oblivion/mods/37983/? Play Special Music Mergable] by Asesino and XJDHDR
+| *'''PlaySpecial - OBSE and SoundCommands Required.esp''' in [http://www.nexusmods.com/oblivion/mods/37983/? Play Special Music Mergable] by Asesino and XJDHDR
 *'''PlaySpecial.esp''' in [http://www.nexusmods.com/oblivion/mods/37983/? Play Special Music Mergable] by Asesino and XJDHDR
 |-
 | XJPRQuest0004
-| Yes
-| 
+| No
+| *'''Immersive Combat Music.esp''' in [http://www.nexusmods.com/oblivion/mods/37983/? Immersive Combat Music] by Strategy Master and XJDHDR
 |-
 | XJPRQuest0005
 | Yes
