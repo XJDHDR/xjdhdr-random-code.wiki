@@ -27,14 +27,15 @@ Here is an explanation of the columns:
 ! Mods using this record
 |-
 | XJPRClothing0001
+| 1.000
 | No
 | *'''Permanent Effects from Quest Items fix.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]] 
 *'''Permanent Effects from Quest Items fix - SI.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]]
 |-
 | XJPRClothing0002
+| 1.000
 | No
-|  
-*'''Permanent Effects from Quest Items fix.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]] 
+| *'''Permanent Effects from Quest Items fix.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]] 
 *'''Permanent Effects from Quest Items fix - SI.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]]
 |-
 | XJPRClothing0003
