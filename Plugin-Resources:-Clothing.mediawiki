@@ -1,0 +1,80 @@
+Hello reader!
+
+This table is used to show which records in my mod "[[Plugin Resources]]" are available for modders to use and which are taken. To claim a record for your mod, you simply have to edit the entry for a record to mark it as taken by your mod. First one to edit the record gets it.
+
+If you are new to wiki editing and want to claim a record: 
+#Login with your Github account. If you don't have one, create one.
+#Click on the "Edit" button next to the green "New Page" button. 
+#After that, look for the entries for the record(s) you want to claim, making sure that the two lines below each record are "Yes" and empty, respectively. 
+#After that, replace the word "Yes" on each record you want to claim with "No". 
+#Then, in the blank line below the "No" you just added, add all the text in the next step, replacing everything between the angle brackets ('''<nowiki><></nowiki>''') with the relevant information (including the angle brackets; angle brackets must not be added to the record claim).
+#<nowiki>*'''<ESP or ESM name>''' in [<link to mod info (Nexus Mods download page, Bethesda Forum topic, etc)> <Mod name>] by <Mod creater(s)></nowiki>. 
+If you are still confused by what you need to do, I would recommend taking a look at this page's source (click on the "Edit" button) and see how the parts of the table that contain claimed records have been written. If this page has no such records, take a look at the [[Plugin Resources: Script|Script records]] page as that one will definitely have claimed records.
+
+
+Here is an explanation of the columns:
+*'''Editor ID''': The Editor ID of the blank record.
+*'''Version''': The oldest version of Plugin Resources that contains this record. Your mod will become dependant on at least whichever version of Plugin Resources is indicated in this column.
+*'''Available?''': Whether or not this record has been claimed. Modders claiming a record have to change the Yes on their chosen record to a No and add details of their mod to the next column.
+*'''Mods using this record''': Lists the name of the plugin and mod that uses this record. Unclaimed records will have nothing in this column.
+
+{| class="wikitable"
+|+ Climate Records
+|-
+! Editor ID
+! Version
+! Available?
+! Mods using this record
+|-
+| XJPRClothing0001
+| No
+| *'''Permanent Effects from Quest Items fix.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]] 
+*'''Permanent Effects from Quest Items fix - SI.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]]
+|-
+| XJPRClothing0002
+| No
+|  
+*'''Permanent Effects from Quest Items fix.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]] 
+*'''Permanent Effects from Quest Items fix - SI.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]]
+|-
+| XJPRClothing0003
+| 1.000
+| Yes
+| 
+|-
+| XJPRClothing0004
+| 1.000
+| Yes
+| 
+|-
+| XJPRClothing0005
+| 1.000
+| Yes
+| 
+|-
+| XJPRClothing0006
+| 1.000
+| Yes
+| 
+|-
+| XJPRClothing0007
+| 1.000
+| Yes
+| 
+|-
+| XJPRClothing0008
+| 1.000
+| Yes
+| 
+|-
+| XJPRClothing0009
+| 1.000
+| Yes
+| 
+|-
+| XJPRClothing0010
+| 1.000
+| Yes
+| 
+|-
+|}
