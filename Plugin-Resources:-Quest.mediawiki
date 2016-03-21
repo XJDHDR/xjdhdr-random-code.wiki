@@ -9,7 +9,7 @@ If you are new to wiki editing and want to claim a record:
 #After that, replace the word "Yes" on each record you want to claim with "No". 
 #Then, in the blank line below the "No" you just added, add all the text in the next step, replacing everything between the angle brackets ('''<nowiki><></nowiki>''') with the relevant information (including the angle brackets; angle brackets must not be added to the record claim).
 #<nowiki>*'''<ESP or ESM name>''' in [<link to mod info (Nexus Mods download page, Bethesda Forum topic, etc)> <Mod name>] by <Mod creater(s)></nowiki>. 
-If you are still confused by what you need to do, I would recommend taking a look at this page's source (click on the "Edit" button) and see how the parts of the table that contain claimed records have been written. If this page has no such records, take a look at the [[Plugin Resources - Script|Script records]] page as that one will definitely have claimed records.
+If you are still confused by what you need to do, I would recommend taking a look at this page's source (click on the "Edit" button) and see how the parts of the table that contain claimed records have been written. If this page has no such records, take a look at the [[Plugin Resources: Script|Script records]] page as that one will definitely have claimed records.
 
 
 Here is an explanation of the columns:
