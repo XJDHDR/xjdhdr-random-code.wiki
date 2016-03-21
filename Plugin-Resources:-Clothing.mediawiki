@@ -29,14 +29,14 @@ Here is an explanation of the columns:
 | XJPRClothing0001
 | 1.000
 | No
-| *'''Permanent Effects from Quest Items fix.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]] 
-*'''Permanent Effects from Quest Items fix - SI.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]]
+| *'''Permanent Effects from Quest Items fix.esp''' in [http://www.nexusmods.com/oblivion/mods/25895/? Permanent Effect from Quest Items fix] by XJDHDR 
+*'''Permanent Effects from Quest Items fix - SI.esp''' in [http://www.nexusmods.com/oblivion/mods/25895/? Permanent Effect from Quest Items fix] by XJDHDR
 |-
 | XJPRClothing0002
 | 1.000
 | No
-| *'''Permanent Effects from Quest Items fix.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]] 
-*'''Permanent Effects from Quest Items fix - SI.esp''' in [[Permanent Effect from Quest Items fix]] by [[User:XJDHDR|XJDHDR]]
+| *'''Permanent Effects from Quest Items fix.esp''' in [http://www.nexusmods.com/oblivion/mods/25895/? Permanent Effect from Quest Items fix] by XJDHDR 
+*'''Permanent Effects from Quest Items fix - SI.esp''' in [http://www.nexusmods.com/oblivion/mods/25895/? Permanent Effect from Quest Items fix] by XJDHDR
 |-
 | XJPRClothing0003
 | 1.000
