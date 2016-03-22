@@ -18,6 +18,9 @@ Here is an explanation of the columns:
 *'''Available?''': Whether or not this record has been claimed. Modders claiming a record have to change the Yes on their chosen record to a No and add details of their mod to the next column.
 *'''Mods using this record''': Lists the name of the plugin and mod that uses this record. Unclaimed records will have nothing in this column.
 
+'''What is that first variable marked as being reserved for "version control" for?'''
+*This variable is used to advertise the version of Plugin Resources that is installed. It will be set to the version number assigned to that release and will be incremented for every new version that is released. It is possible for your mod to use the value of this global variable to figure out what version of Plugin Resources the user has installed, test if it is greater than or equal to the version required by your mod and display a warning to the user if it isn't.
+
 {| class="wikitable"
 |+ Global Records
 |-
