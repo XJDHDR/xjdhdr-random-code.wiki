@@ -21,8 +21,8 @@ Here is an explanation of the columns:
 - **Mods using this record**: Lists the name of the plugin and mod that uses this record. Unclaimed records will have nothing in this column.
 
 
-| Editor ID     | Version | Available? | Mods using this record                                                                                                                                              |
-|---------------|---------|------------|---------------------------------------------------------------------------|
+| Editor ID     | Version | Available? | Mods using this record                         |
+|---------------|---------|------------|------------------------------------------------|
 | XJPRQuest0001 | 1.000   | No         | - **Permanent Effects from Quest Items fix.esp** in [Permanent Effect from Quest Items fix](http://www.nexusmods.com/oblivion/mods/25895/)  by XJDHDR <br> - **Permanent Effects from Quest Items fix - SI.esp** in [Permanent Effect from Quest Items fix](http://www.nexusmods.com/oblivion/mods/25895/) by XJDHDR  |
 | XJPRQuest0002 | 1.000   | No         | - **CombatFPSOptimizer.esp** in [Combat FPS Optimizer Updated Mergable](http://www.nexusmods.com/oblivion/mods/37983/) by Dieterweb, Zenball and XJDHDR  |
 | XJPRQuest0003 | 1.000   | No         | - **PlaySpecial - OBSE and SoundCommands Required.esp** in [Play Special Music Mergable](http://www.nexusmods.com/oblivion/mods/37983/) by Asesino and XJDHDR <br>- **PlaySpecial.esp** in [Play Special Music Mergable](http://www.nexusmods.com/oblivion/mods/37983/) by Asesino and XJDHDR  |
