@@ -27,3 +27,8 @@ Here is an explanation of the columns:
 | XJPRDoor0003 | 1.000   | Yes        |                        |
 | XJPRDoor0004 | 1.000   | Yes        |                        |
 | XJPRDoor0005 | 1.000   | Yes        |                        |
+| XJPRDoor0006 | 1.000   | Yes        |                        |
+| XJPRDoor0007 | 1.000   | Yes        |                        |
+| XJPRDoor0008 | 1.000   | Yes        |                        |
+| XJPRDoor0009 | 1.000   | Yes        |                        |
+| XJPRDoor0010 | 1.000   | Yes        |                        |
