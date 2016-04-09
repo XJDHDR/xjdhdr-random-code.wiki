@@ -32,7 +32,3 @@ Here is an explanation of the columns:
 | XJPRAIPackage0008 | 1.000   | Yes        |                        |
 | XJPRAIPackage0009 | 1.000   | Yes        |                        |
 | XJPRAIPackage0010 | 1.000   | Yes        |                        |
-
-
-  [Plugin Resources]: Plugin_Resources "wikilink"
-  [Script records]: Plugin_Resources:_Script "wikilink"
