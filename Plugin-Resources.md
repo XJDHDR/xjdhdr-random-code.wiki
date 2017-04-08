@@ -85,34 +85,27 @@ At the moment, you can use the following records in the ESM without any problems
 
 
 The following are also provided, but there are some caveats:
-- [[Conversation Topic|Plugin Resources: Conversation Topic]]
- - Conversation Topics can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled.
- - The Editor ID for Conversation Topics can only be changed using TES4Edit.
-- [[Dialog Topic|Plugin Resources: Dialog Topic]]
- - Same as Conversation Topics.
-- [[Cell|Plugin Resources: Cell]]
- - There are none available by default in the ESM. These have to be specifically requested. The reason is because after you create a new cell, you will have to place some objects in the cell. The problem with doing this is that each object placement is regarded by Wrye Bash as a new reference record and will refuse to merge it into the Bashed Patch. The solution then is to request a new cell and state how many objects you intend to place into the cell. I will then create a new cell with the required number of placeholder references which you then use the CS's Search and Replace function on.
- - Cell edits can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled.
-- [[Non-Player Character|Plugin Resources: NPC]]
- - If you open an NPC record that you are not going to use, don't click on "OK". This saves the NPC record in your plugin as a dirty edit with only the "Class" parameter modified.
+
+| Record type                | Caveat                                        |
+|----------------------------|-----------------------------------------------|
+| [[Conversation Topic|Plugin Resources: Conversation Topic]] | Conversation Topics can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled. <br>The Editor ID for Conversation Topics can only be changed using TES4Edit. |
+| [[Dialog Topic|Plugin Resources: Dialog Topic]] | Same as Conversation Topics. |
+| [[Cell|Plugin Resources: Cell]] | There are none available by default in the ESM. These have to be specifically requested. The reason is because after you create a new cell, you will have to place some objects in the cell. The problem with doing this is that each object placement is regarded by Wrye Bash as a new reference record and will refuse to merge it into the Bashed Patch. The solution then is to request a new cell and state how many objects you intend to place into the cell. I will then create a new cell with the required number of placeholder references which you then use the CS's Search and Replace function on. <br>Cell edits can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled. | 
+| [[Non-Player Character|Plugin Resources: NPC]] | If you open an NPC record that you are not going to use, don't click on "OK". This saves the NPC record in your plugin as a dirty edit with only the "Class" parameter modified. |
+
 
 The following are not provided and won't be provided until the conditions noted are met:
-- Animated Object
- - My attempts to create Animated Object records causes my CS to crash. If there is a demand for these and the cause of my crashes is found, I will make some blank records.
-- Birthsign
- - All blank birth signs created by my ESM will appear in the Birth signs menu when the player is creating their new character. I will not create blank Birth sign records unless either I am wrong or there is a way to hide blank birth signs.
-- Class
- - Same as Birth signs.
-- Game Setting
- - The game won't recognize any new settings created by my ESM unless someone hacks Oblivion in such a way that new settings can be recognized. Additionally, Game Setting changes can only be merged into the Bashed Patch if CBash is enabled.
-- Idle Animation
- - Probably more trouble than it's worth.
-- Region
- - Haven't really investigated this but it's probably associated with worldspaces.
-- Skill
- - The game won't recognise any new skills created by my ESM unless someone hacks Oblivion in such a way that new skills can be recognised.
-- Worldspace
- - Worldspace edits are only mergable if CBash is enabled. Also, any new objects placed in the worldspace is a new reference, so I would have to custom create blank worldspaces with reference placeholders. Nah, I think interior cells are bad enough.
+
+| Record type                | Reason                                        |
+|----------------------------|-----------------------------------------------|
+| Animated Object | My attempts to create Animated Object records causes my CS to crash. If there is a demand for these and the cause of my crashes is found, I will make some blank records. |
+| Birthsign | All blank birth signs created by my ESM will appear in the Birth signs menu when the player is creating their new character. I will not create blank Birth sign records unless either I am wrong or there is a way to hide blank birth signs. |
+| Class | Same as Birth signs. |
+| Game Setting | The game won't recognize any new settings created by my ESM unless someone hacks Oblivion in such a way that new settings can be recognized. Additionally, Game Setting changes can only be merged into the Bashed Patch if CBash is enabled. |
+| Idle Animation | Probably more trouble than it's worth. |
+| Region | Haven't really investigated this but it's probably associated with worldspaces. |
+| Skill | The game won't recognise any new skills created by my ESM unless someone hacks Oblivion in such a way that new skills can be recognised. |
+| Worldspace | Worldspace edits are only mergable if CBash is enabled. Also, any new objects placed in the worldspace is a new reference, so I would have to custom create blank worldspaces with reference placeholders. Nah, I think interior cells are bad enough. |
 
 What if I'm trying to claim a record at the same time as someone else?
 ======================================================================
