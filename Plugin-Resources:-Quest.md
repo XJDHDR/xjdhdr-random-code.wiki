@@ -11,7 +11,7 @@ If you are new to wiki editing and want to claim a record:
 5. Then, in the blank area next to the “No” you just added, copy-paste all the text in step 6, replacing the angle brackets (**<>**) and everything between them with the relevant information (again, remove the angle brackets as well).
 6. `**<ESP or ESM name>** in [<Mod name>](<link to mod info (Nexus Mods download page, Bethesda Forum topic, etc)>)  by <Mod creator(s)>.`
 
-If you are still confused by what you need to do, I would recommend taking a look at this page's source (click on the “Edit” button) and see how the parts of the table that contain claimed records have been written. If this page has no such records, take a look at the [[Script records|Plugin-Resources:-Script]] page as that one will definitely have claimed records.
+If you are still confused by what you need to do, I would recommend taking a look at this page's source (click on the “Edit” button) and see how the parts of the table that contain claimed records have been written. If this page has no such records, take a look at the [[Script records|Plugin Resources: Script]] page as that one will definitely have claimed records.
 
 Here is an explanation of the columns:
 
@@ -20,6 +20,8 @@ Here is an explanation of the columns:
 - **Available?**: Whether or not this record has been claimed. Modders claiming a record have to change the Yes on their chosen record to a No and add details of their mod to the next column.
 - **Mods using this record**: Lists the name of the plugin and mod that uses this record. Unclaimed records will have nothing in this column.
 
+**What is that last quest marked as "reserved for version control" for?**
+- That quest has scripts attached that update the value of the global variable that is used to advertise the version of Plugin Resources that is installed. [[Please see this page for more info.|Plugin Resources: Version Control]]
 
 | Editor ID     | Version | Available? | Mods using this record                         |
 |---------------|---------|------------|------------------------------------------------|
@@ -33,3 +35,14 @@ Here is an explanation of the columns:
 | XJPRQuest0008 | 1.000   | Yes        |                                                |
 | XJPRQuest0009 | 1.000   | Yes        |                                                |
 | XJPRQuest0010 | 1.000   | Yes        |                                                |
+| XJPRQuest0011 | 1.001   | Yes        |                                                |
+| XJPRQuest0012 | 1.001   | Yes        |                                                |
+| XJPRQuest0013 | 1.001   | Yes        |                                                |
+| XJPRQuest0014 | 1.001   | Yes        |                                                |
+| XJPRQuest0015 | 1.001   | Yes        |                                                |
+| XJPRQuest0016 | 1.001   | Yes        |                                                |
+| XJPRQuest0017 | 1.001   | Yes        |                                                |
+| XJPRQuest0018 | 1.001   | Yes        |                                                |
+| XJPRQuest0019 | 1.001   | Yes        |                                                |
+| XJPRQuest0020 | 1.001   | Yes        |                                                |
+| XJPRVersionQuest |  1.001  |   No    | None, reserved for version control.            |
