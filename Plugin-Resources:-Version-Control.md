@@ -19,13 +19,16 @@ If XJPRaVersionVar < 1.001
    ; Do something
 EndIf
 ````
-This can be used in a quest stage or dialogue script as well. I recommend that you use a greater than or less than test rather than testing if the version is equal or not equal to a specific number. You could also use this variable in other places such as a dialogue topic, AI package, etc.
+- This can be used in a quest stage or dialogue script as well. I recommend that you use a greater than or less than test rather than testing if the version is equal or not equal to a specific number. You could also use this variable in other places such as a dialogue topic, AI package, etc.
 
 **Can't I just use the _GetPluginVersion_ command to find this info?**
 - Possibly, use whichever method works for you.
 
+**How can I find out what version of PR I require?**
+- First, I don't plan to release any updates that will create compatibility problems so there is no need to test if the version number is equal to a specific number or within a specific range. Besides that, there is a version number next to every blank record. Just figure out what record you are using that has the highest version number and you can just use that.
+
 **I am a mod user. What does all of this mean for me?**
-Not much really. Just try to ensure that you are always running the latest version of PR. There is no reason to stick with an older version. If you fail to keep PR updated, you might see a message from a mod which will ask you to update.
+- Not much really. Just try to ensure that you are always running the latest version of PR. There is no reason to stick with an older version. If you fail to keep PR updated, you might see a message from a mod which will ask you to update.
 
 **Can I modify any record associated with version control in my mod?**
 - No
@@ -37,7 +40,7 @@ Not much really. Just try to ensure that you are always running the latest versi
 - No, that variable must remain set to the value I set. Besides, there is no point in modifying that variable as my scripts will reset it back to the correct value.
 
 **But that variable is reporting the wrong version!**
-I do check this stuff before I release a new version. However, if a mistake does creep in, please report it or any other bug you notice to me and I will fix it.
+- I do check this stuff before I release a new version. However, if a mistake does creep in, please report it or any other bug you notice to me and I will fix it.
 
 **I have a suggestion that will improve your version control.**
 - Excellent! If you have any suggestions or requests, please do send me a message.
