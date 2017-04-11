@@ -79,12 +79,12 @@ The following are not provided and won't be provided until the conditions noted 
 
 | Record type                | Reason                                        |
 |----------------------------|-----------------------------------------------|
-| Birthsign | All blank birth signs created by my ESM will appear in the Birth signs menu when the player is creating their new character. I will not create blank Birth sign records unless either I am wrong or there is a way to hide blank birth signs. |
+| Birthsign | All blank birth signs created by my ESM will appear in the Birth signs menu when the player is creating their new character (specifically, in a game without an alternate start mod, it will be the point where Uriel Septim asks the player what sign marked their character's birth). I will not create blank Birthsign records unless there is a way to hide them. |
 | Game Setting | The game won't recognize any new settings created by my ESM unless someone hacks Oblivion in such a way that new settings can be recognized. Additionally, Game Setting changes can only be merged into the Bashed Patch if CBash is enabled. |
-| Idle Animation | This requires creating a record for every skeleton NIF every modder will use and has the potential to create massive conflicts. I might be persuaded to create blank records on request but until that happens, I'm not inclined to create them. |
+| Idle Animation | This requires creating a record for every skeleton NIF that every modder using my mod will create and has the potential to create massive conflicts. I might be persuaded (however slim the probability) to create blank records on request but until that happens, I'm not inclined to create them. |
 | Region | Are attached to Worldspaces. Won't be added for the same reason Worldspaces won't be added. |
 | Skill | The game won't recognise any new skills created by my ESM unless someone hacks Oblivion in such a way that new skills can be recognised. It's probably possible but no one has made it happen. |
-| Worldspace | Worldspace edits are only mergable if CBash is enabled. Also, any new objects placed in the worldspace is a new reference, so I would have to custom create blank worldspaces with reference placeholders. That will require much more work to support than Cell records and I'm not confident the result will be mergable. |
+| Worldspace | Worldspace edits are only mergable if CBash is enabled. Also, any new objects placed in the worldspace is a new reference, so I would have to custom create blank worldspaces with reference placeholders. That will require much more work to support than Cell records and I'm not confident the result will be mergable. Finally, if the intention is to add objects to one of the worldspaces in Oblivion (e.g. Tamriel), there is a bug in the game where the landscape vanishes if an ESM (i.e. my mod) makes any modifications to a worldspace added by another ESM (which I would need to do to add the blank records). |
 
 
 What if I'm trying to claim a record at the same time as someone else?
@@ -116,11 +116,6 @@ Known Issues or Bugs
 
 None.
 
-
-Requirements
-============
-
-None
 
 
 Credits
