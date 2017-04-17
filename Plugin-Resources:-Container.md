@@ -27,3 +27,4 @@ Here is an explanation of the columns:
 | XJPRContainer0003 | 1.000   | Yes        |                        |
 | XJPRContainer0004 | 1.000   | Yes        |                        |
 | XJPRContainer0005 | 1.000   | Yes        |                        |
+| XjPRTempSafeTransferContainer | 1.001 | No | None, reserved for temporary storage of items being moved with scripts. |
