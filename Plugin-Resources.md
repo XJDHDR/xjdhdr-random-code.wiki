@@ -38,8 +38,8 @@ At the moment, you can use the following records in the ESM without any problems
 
 | Row 1 | Row 2 | 
 |-------|-------|
-| [Activator](../Plugin-Resources:-Activator)                        | [Key](../Plugin-Resources:-Key)                   |
-| [AI Package](../Plugin-Resources:-AI-Package)                      | [Light](../Plugin-Resources:-Light)               |
+| [Activator](./Plugin-Resources:-Activator)                        | [Key](./Plugin-Resources:-Key)                   |
+| [AI Package](./Plugin-Resources:-AI-Package)                      | [Light](../Plugin-Resources:-Light)               |
 | [Alchemical Apparatus](../Plugin-Resources:-Alchemical-Apparatus)  | [Load Screen](../Plugin-Resources:-Load-Screen)   |
 | [Ammunition](../Plugin-Resources:-Ammunition)            | [Landscape Texture](../Plugin-Resources:-Landscape-Texture) |
 | [Animated Object](../Plugin-Resources:-Animated-Object)    | [Leveled Creature](../Plugin-Resources:-Leveled-Creature) |
