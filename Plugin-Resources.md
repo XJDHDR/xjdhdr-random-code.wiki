@@ -38,30 +38,30 @@ At the moment, you can use the following records in the ESM without any problems
 
 | Row 1 | Row 2 | 
 |-------|-------|
-| [Activator](./Plugin-Resources:-Activator)                        | [Key](./Plugin-Resources:-Key)                   |
-| [AI Package](./Plugin-Resources:-AI-Package)                      | [Light](../Plugin-Resources:-Light)               |
-| [Alchemical Apparatus](../Plugin-Resources:-Alchemical-Apparatus)  | [Load Screen](../Plugin-Resources:-Load-Screen)   |
-| [Ammunition](../Plugin-Resources:-Ammunition)            | [Landscape Texture](../Plugin-Resources:-Landscape-Texture) |
-| [Animated Object](../Plugin-Resources:-Animated-Object)    | [Leveled Creature](../Plugin-Resources:-Leveled-Creature) |
-| [Armor](../Plugin-Resources:-Armor)                                | [Leveled Item](../Plugin-Resources:-Leveled-Item) |
-| [Book](../Plugin-Resources:-Book)                                | [Leveled Spell](../Plugin-Resources:-Leveled-Spell) |
-| [Class](../Plugin-Resources:-Class)                                | [Misc. Item](../Plugin-Resources:-Misc-Item)      |
-| [Climate](../Plugin-Resources:-Climate)                            | [Non-Player Character](../Plugin-Resources:-NPC)  |
-| [Clothing](../Plugin-Resources:-Clothing)                          | [Potion](../Plugin-Resources:-Potion)             |
-| [Combat Style](../Plugin-Resources:-Combat-Style)                  | [Quest](../Plugin-Resources:-Quest)               |
-| [Container](../Plugin-Resources:-Container)                        | [Race](../Plugin-Resources:-Race)                 |
-| [Creature](../Plugin-Resources:-Creature)                          | [Script](../Plugin-Resources:-Script)             |
-| [Door](../Plugin-Resources:-Door)                                  | [Sigil Stone](../Plugin-Resources:-Sigil-Stone)   |
-| [Effect Shader](../Plugin-Resources:-Effect-Shader)                | [Soul Gem](../Plugin-Resources:-Soul-Gem)         |
-| [Enchantment](../Plugin-Resources:-Enchantment)                    | [Sound](../Plugin-Resources:-Sound)               |
-| [Eyes](../Plugin-Resources:-Eyes)                                  | [Spell](../Plugin-Resources:-Spell)               |
-| [Faction](../Plugin-Resources:-Faction)                            | [Static](../Plugin-Resources:-Static)             |
-| [Flora](../Plugin-Resources:-Flora)                                | [Subspace](../Plugin-Resources:-Subspace)         |
-| [Furniture](../Plugin-Resources:-Furniture)                        | [Tree](../Plugin-Resources:-Tree)                 |
-| [Global](../Plugin-Resources:-Global)                              | [Water](../Plugin-Resources:-Water)               |
-| [Grass](../Plugin-Resources:-Grass)                                | [Weapon](../Plugin-Resources:-Weapon)             |
-| [Hair](../Plugin-Resources:-Hair)                                  | [Weather](../Plugin-Resources:-Weather)           |
-| [Ingredient](../Plugin-Resources:-Ingredient)                    |                                                 |
+| [Activator](./Plugin-Resources:-Activator)                        | [Key](./Plugin-Resources:-Key)                    |
+| [AI Package](./Plugin-Resources:-AI-Package)                      | [Light](./Plugin-Resources:-Light)                |
+| [Alchemical Apparatus](./Plugin-Resources:-Alchemical-Apparatus)  | [Load Screen](./Plugin-Resources:-Load-Screen)    |
+| [Ammunition](./Plugin-Resources:-Ammunition)            | [Landscape Texture](./Plugin-Resources:-Landscape-Texture)  |
+| [Animated Object](./Plugin-Resources:-Animated-Object)    | [Leveled Creature](./Plugin-Resources:-Leveled-Creature)  |
+| [Armor](./Plugin-Resources:-Armor)                                | [Leveled Item](./Plugin-Resources:-Leveled-Item)  |
+| [Book](./Plugin-Resources:-Book)                                | [Leveled Spell](./Plugin-Resources:-Leveled-Spell)  |
+| [Class](./Plugin-Resources:-Class)                                | [Misc. Item](./Plugin-Resources:-Misc-Item)       |
+| [Climate](./Plugin-Resources:-Climate)                            | [Non-Player Character](./Plugin-Resources:-NPC)   |
+| [Clothing](./Plugin-Resources:-Clothing)                          | [Potion](./Plugin-Resources:-Potion)              |
+| [Combat Style](./Plugin-Resources:-Combat-Style)                  | [Quest](./Plugin-Resources:-Quest)                |
+| [Container](./Plugin-Resources:-Container)                        | [Race](./Plugin-Resources:-Race)                  |
+| [Creature](./Plugin-Resources:-Creature)                          | [Script](./Plugin-Resources:-Script)              |
+| [Door](./Plugin-Resources:-Door)                                  | [Sigil Stone](./Plugin-Resources:-Sigil-Stone)    |
+| [Effect Shader](./Plugin-Resources:-Effect-Shader)                | [Soul Gem](./Plugin-Resources:-Soul-Gem)          |
+| [Enchantment](./Plugin-Resources:-Enchantment)                    | [Sound](./Plugin-Resources:-Sound)                |
+| [Eyes](./Plugin-Resources:-Eyes)                                  | [Spell](./Plugin-Resources:-Spell)                |
+| [Faction](./Plugin-Resources:-Faction)                            | [Static](./Plugin-Resources:-Static)              |
+| [Flora](./Plugin-Resources:-Flora)                                | [Subspace](./Plugin-Resources:-Subspace)          |
+| [Furniture](./Plugin-Resources:-Furniture)                        | [Tree](./Plugin-Resources:-Tree)                  |
+| [Global](./Plugin-Resources:-Global)                              | [Water](./Plugin-Resources:-Water)                |
+| [Grass](./Plugin-Resources:-Grass)                                | [Weapon](./Plugin-Resources:-Weapon)              |
+| [Hair](./Plugin-Resources:-Hair)                                  | [Weather](./Plugin-Resources:-Weather)            |
+| [Ingredient](./Plugin-Resources:-Ingredient)                    |                                                 |
 
 
 
@@ -69,9 +69,9 @@ The following are also provided, but there are some caveats:
 
 | Record type                | Caveat                                        |
 |----------------------------|-----------------------------------------------|
-| [Conversation Topic](../Plugin-Resources:-Conversation-Topic) | Conversation Topics can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled. <br>The Editor ID for Conversation Topics can only be changed using TES4Edit. |
-| [Dialog Topic](../Plugin-Resources:-Dialog-Topic) | Same as Conversation Topics. |
-| [Cell](../Plugin-Resources:-Cell) | There are none available by default in the ESM. These have to be specifically requested. The reason is because after you create a new cell, you will have to place some objects in the cell. The problem with doing this is that each object placement is regarded by Wrye Bash as a new reference record and will refuse to merge it into the Bashed Patch. The solution then is to request a new cell and state how many objects you intend to place into the cell. I will then create a new cell with the required number of placeholder references which you then use the CS's Search and Replace function on. <br>Cell edits can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled. | 
+| [Conversation Topic](./Plugin-Resources:-Conversation-Topic) | Conversation Topics can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled. <br>The Editor ID for Conversation Topics can only be changed using TES4Edit. |
+| [Dialog Topic](./Plugin-Resources:-Dialog-Topic) | Same as Conversation Topics. |
+| [Cell](./Plugin-Resources:-Cell) | There are none available by default in the ESM. These have to be specifically requested. The reason is because after you create a new cell, you will have to place some objects in the cell. The problem with doing this is that each object placement is regarded by Wrye Bash as a new reference record and will refuse to merge it into the Bashed Patch. The solution then is to request a new cell and state how many objects you intend to place into the cell. I will then create a new cell with the required number of placeholder references which you then use the CS's Search and Replace function on. <br>Cell edits can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled. | 
 
 
 
