@@ -2,6 +2,8 @@ Hello reader!
 
 This table is used to show which records in my mod "[[Plugin Resources]]" are available for modders to use and which are taken. To claim a record for your mod, you simply have to edit the entry for a record to mark it as taken by your mod. First one to edit the record gets it.
 
+Please note that there are no new "Cell" records available to claim by default. These have to be requested. Once I have added a requested cell to _Plugin Resources_, I will likely add an entry here for that cell and mark it as claimed at the same time. If I forget to do this, you are welcome to add the entry yourself.
+
 If you are new to wiki editing and want to claim a record:
 
 1. Login with your Github account. If you don't have one, create one.
