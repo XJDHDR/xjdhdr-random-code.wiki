@@ -3,12 +3,12 @@
 
 **What records are used for version control?**
 - Global Variables: XJPRaVersionVar
-- Quests: XJPRVersionQuest
-- Scripts: zzzzXJPRVersionScript and zzzzXJPRVersionFunction
+- Quests: zzzzXJPRVersionQuest and zzzzXJPRVersionQuestRunningQuest
+- Scripts: zzzzXJPRVersionFunction, zzzzXJPRVersionScript and zzzzXJPRVersionQuestRunningScript
 
 **What are those scripts and quests for?**
-- When a person starts a new game in Oblivion, global variables are set to the values defined by your mod load order. In PR's case, it's value will be set to whatever version of the mod the user has installed at the time. When the player saves their game, the value of those global variables are stored in the save game. These values do not change if the mod user installs a later version of the mod that has a different value set for that global variable then loads that save. 
-- The purpose of those scripts and quests is to change the value of the global variable to be equal to the version of PR that is currently installed. Unlike global variables, new versions of a script are applied to a save game. Before every release, I will update the scripts to set that variable to whatever version I am about to release.
+- When a person starts a new game in Oblivion, global variables are set to the values defined by your mod load order. In PR's case, it's value will be set to whatever version of the mod the user has installed at the time. When the player saves their game, the value of those global variables are stored in the save game. These values do not change if the mod user installs a different version of the mod that has a different value set for that global variable then loads that save. 
+- The purpose of those scripts and quests is to change the value of the global variable to be equal to the version of PR that is currently installed. Unlike global variables, scripts are not attached to a save game and so do get updated with new version of a mod. Before every release, I will update the scripts to set that variable to whatever version I am about to release.
 
 **I am a modder. How can I use version control in my mod?**
 - Just query the value of the _**XJPRaVersionVar**_. It is a float variable that is equal to whatever version of PR the mod user has installed. For example, if the mod user has PR v1.001 installed, the variable will be equal to "**1.001**". The obvious place to use this would be a script. Here is an example snippet of code:
