@@ -20,6 +20,9 @@ Here is an explanation of the columns:
 - **Available?**: Whether or not this record has been claimed. Modders claiming a record have to change the Yes on their chosen record to a No and add details of their mod to the next column.
 - **Mods using this record**: Lists the name of the plugin and mod that uses this record. Unclaimed records will have nothing in this column.
 
+**What is that last class marked as "used to fix a quirk in the Construction Set" for?**
+- There is a quirk in the CS where if you open a NPC record that doesn't have a Class selected then click on "OK", that creates a dirty edit in your plugin. This junk class is selected for all of my blank NPC records to prevent this.
+
 | Editor ID      | Version | Available? | Mods using this record                              |
 |----------------|---------|------------|-----------------------------------------------------|
 | XJPRClass0001  | 1.001   | Yes        |                                                     |
