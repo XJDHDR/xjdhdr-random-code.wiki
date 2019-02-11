@@ -36,34 +36,24 @@ Each listed record below has a link to a wiki page on this wiki. The wiki page y
 
 At the moment, you can use the following records in the ESM without any problems:
 
-| Row 1 | Row 2 | 
-|-------|-------|
-| [Activator](./Plugin-Resources:-Activator)                        | [Key](./Plugin-Resources:-Key)                    |
-| [AI Package](./Plugin-Resources:-AI-Package)                      | [Light](./Plugin-Resources:-Light)                |
-| [Alchemical Apparatus](./Plugin-Resources:-Alchemical-Apparatus)  | [Load Screen](./Plugin-Resources:-Load-Screen)    |
-| [Ammunition](./Plugin-Resources:-Ammunition)            | [Landscape Texture](./Plugin-Resources:-Landscape-Texture)  |
-| [Animated Object](./Plugin-Resources:-Animated-Object)    | [Leveled Creature](./Plugin-Resources:-Leveled-Creature)  |
-| [Armor](./Plugin-Resources:-Armor)                                | [Leveled Item](./Plugin-Resources:-Leveled-Item)  |
-| [Book](./Plugin-Resources:-Book)                                | [Leveled Spell](./Plugin-Resources:-Leveled-Spell)  |
-| [Class](./Plugin-Resources:-Class)                                | [Misc. Item](./Plugin-Resources:-Misc-Item)       |
-| [Climate](./Plugin-Resources:-Climate)                            | [Non-Player Character](./Plugin-Resources:-NPC)   |
-| [Clothing](./Plugin-Resources:-Clothing)                          | [Potion](./Plugin-Resources:-Potion)              |
-| [Combat Style](./Plugin-Resources:-Combat-Style)                  | [Quest](./Plugin-Resources:-Quest)                |
-| [Container](./Plugin-Resources:-Container)                        | [Race](./Plugin-Resources:-Race)                  |
-| [Creature](./Plugin-Resources:-Creature)                          | [Script](./Plugin-Resources:-Script)              |
-| [Door](./Plugin-Resources:-Door)                                  | [Sigil Stone](./Plugin-Resources:-Sigil-Stone)    |
-| [Effect Shader](./Plugin-Resources:-Effect-Shader)                | [Soul Gem](./Plugin-Resources:-Soul-Gem)          |
-| [Enchantment](./Plugin-Resources:-Enchantment)                    | [Sound](./Plugin-Resources:-Sound)                |
-| [Eyes](./Plugin-Resources:-Eyes)                                  | [Spell](./Plugin-Resources:-Spell)                |
-| [Faction](./Plugin-Resources:-Faction)                            | [Static](./Plugin-Resources:-Static)              |
-| [Flora](./Plugin-Resources:-Flora)                                | [Subspace](./Plugin-Resources:-Subspace)          |
-| [Furniture](./Plugin-Resources:-Furniture)                        | [Tree](./Plugin-Resources:-Tree)                  |
-| [Global](./Plugin-Resources:-Global)                              | [Water](./Plugin-Resources:-Water)                |
-| [Grass](./Plugin-Resources:-Grass)                                | [Weapon](./Plugin-Resources:-Weapon)              |
-| [Hair](./Plugin-Resources:-Hair)                                  | [Weather](./Plugin-Resources:-Weather)            |
-| [Ingredient](./Plugin-Resources:-Ingredient)                    |                                                 |
-
-
+| Row 1 | Row 2 | Row 3 | 
+|-------|-------|-------|
+| [Activator](./Plugin-Resources:-Activator)                       | [Eyes](./Plugin-Resources:-Eyes)                  | [Non-Player Character](./Plugin-Resources:-NPC)   |
+| [AI Package](./Plugin-Resources:-AI-Package)                     | [Faction](./Plugin-Resources:-Faction)            | [Potion](./Plugin-Resources:-Potion)              |
+| [Alchemical Apparatus](./Plugin-Resources:-Alchemical-Apparatus) | [Flora](./Plugin-Resources:-Flora)                | [Quest](./Plugin-Resources:-Quest)                |
+| [Ammunition](./Plugin-Resources:-Ammunition)                     | [Furniture](./Plugin-Resources:-Furniture)        | [Race](./Plugin-Resources:-Race)                  |
+| [Animated Object](./Plugin-Resources:-Animated-Object)           | [Global](./Plugin-Resources:-Global)              | [Script](./Plugin-Resources:-Script)              |
+| [Armor](./Plugin-Resources:-Armor)                               | [Grass](./Plugin-Resources:-Grass)                | [Sigil Stone](./Plugin-Resources:-Sigil-Stone)    |
+| [Book](./Plugin-Resources:-Book)                                 | [Hair](./Plugin-Resources:-Hair)                  | [Soul Gem](./Plugin-Resources:-Soul-Gem)          |
+| [Class](./Plugin-Resources:-Class)                               | [Ingredient](./Plugin-Resources:-Ingredient)      | [Sound](./Plugin-Resources:-Sound)                |
+| [Climate](./Plugin-Resources:-Climate)                           | [Key](./Plugin-Resources:-Key)                    | [Spell](./Plugin-Resources:-Spell)                |
+| [Clothing](./Plugin-Resources:-Clothing)                         | [Light](./Plugin-Resources:-Light)                | [Static](./Plugin-Resources:-Static)              |
+| [Combat Style](./Plugin-Resources:-Combat-Style)                 | [Load Screen](./Plugin-Resources:-Load-Screen)    | [Subspace](./Plugin-Resources:-Subspace)          |
+| [Container](./Plugin-Resources:-Container)                       | [Landscape Texture](./Plugin-Resources:-Landscape-Texture) | [Tree](./Plugin-Resources:-Tree)         |
+| [Creature](./Plugin-Resources:-Creature)                         | [Leveled Creature](./Plugin-Resources:-Leveled-Creature) | [Water](./Plugin-Resources:-Water)         |
+| [Door](./Plugin-Resources:-Door)                                 | [Leveled Item](./Plugin-Resources:-Leveled-Item)  | [Weapon](./Plugin-Resources:-Weapon)              |
+| [Effect Shader](./Plugin-Resources:-Effect-Shader)               | [Leveled Spell](./Plugin-Resources:-Leveled-Spell) | [Weather](./Plugin-Resources:-Weather)           |
+| [Enchantment](./Plugin-Resources:-Enchantment)                   | [Misc. Item](./Plugin-Resources:-Misc-Item)       | |
 
 The following are also provided, but there are some caveats:
 
