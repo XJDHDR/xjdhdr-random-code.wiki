@@ -20,8 +20,11 @@ Here is an explanation of the columns:
 - **Available?**: Whether or not this record has been claimed. Modders claiming a record have to change the Yes on their chosen record to a No and add details of their mod to the next column.
 - **Mods using this record**: Lists the name of the plugin and mod that uses this record. Unclaimed records will have nothing in this column.
 
-**What are those last two scripts marked as "reserved for version control" for?**
+**What are those three scripts marked as "reserved for version control" for?**
 - Those scripts update the value of the global variable that is used to advertise the version of Plugin Resources that is installed. [[Please see this page for more info.|Plugin Resources: Version Control]]
+
+**What is that last script marked as "reserved for item removal function" for?**
+- This script provides a function that modders can use to remove every single item that an NPC or container is carrying. That said, it is mostly useful for doing so to the Player Character. [[Please see this page for more info.|Plugin Resources: Player Empty Inventory Function]]
 
 | Editor ID      | Version | Available? | Mods using this record                         |
 |----------------|---------|------------|------------------------------------------------|
@@ -75,6 +78,7 @@ Here is an explanation of the columns:
 | XJPRScript0048 | 1.001   | Yes        |                                                |
 | XJPRScript0049 | 1.001   | Yes        |                                                |
 | XJPRScript0050 | 1.001   | Yes        |                                                |
-| zzzzXJPRVersionScript | 1.001 |  No  | None, reserved for version control.            |
-| zzzzXJPRVersionFunction | 1.001 | No | None, reserved for version control.            |
-
+| zzzzXJPRVersionScript | 1.001 |  No   | None, reserved for version control.            |
+| zzzzXJPRVersionFunction | 1.001 | No  | None, reserved for version control.            |
+| zzzzXJPRVersionQuestRunningScript | 1.001 | No | None, reserved for version control.   |
+| zzzzXjPrRemoveAllItemsFromPlayerFunctionScript | 1.001 | No | None, reserved for item removal function. |
