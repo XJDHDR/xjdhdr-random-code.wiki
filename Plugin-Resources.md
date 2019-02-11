@@ -59,9 +59,10 @@ The following are also provided, but there are some caveats:
 
 | Record type                | Caveat                                        |
 |----------------------------|-----------------------------------------------|
+| [Cell](./Plugin-Resources:-Cell) | There are none available by default in the ESM. These have to be specifically requested. The reason is because after you create a new cell, you will have to place some objects in the cell. The problem with doing this is that each object placement is regarded by Wrye Bash as a new reference record and will refuse to merge it into the Bashed Patch. The solution then is to request a new cell and state how many objects you intend to place into the cell. I will then create a new cell with the required number of placeholder references which you then use the CS's Search and Replace function on. <br>Cell edits can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled. | 
 | [Conversation Topic](./Plugin-Resources:-Conversation-Topic) | Conversation Topics can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled. <br>The Editor ID for Conversation Topics can only be changed using TES4Edit. |
 | [Dialog Topic](./Plugin-Resources:-Dialog-Topic) | Same as Conversation Topics. |
-| [Cell](./Plugin-Resources:-Cell) | There are none available by default in the ESM. These have to be specifically requested. The reason is because after you create a new cell, you will have to place some objects in the cell. The problem with doing this is that each object placement is regarded by Wrye Bash as a new reference record and will refuse to merge it into the Bashed Patch. The solution then is to request a new cell and state how many objects you intend to place into the cell. I will then create a new cell with the required number of placeholder references which you then use the CS's Search and Replace function on. <br>Cell edits can only be merged into the Bashed Patch if CBash is enabled. Since this is still a beta and disabled by default, most end-users won't have it enabled. | 
+
 
 
 
