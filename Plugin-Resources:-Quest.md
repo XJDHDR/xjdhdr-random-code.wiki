@@ -20,8 +20,8 @@ Here is an explanation of the columns:
 - **Available?**: Whether or not this record has been claimed. Modders claiming a record have to change the Yes on their chosen record to a No and add details of their mod to the next column.
 - **Mods using this record**: Lists the name of the plugin and mod that uses this record. Unclaimed records will have nothing in this column.
 
-**What is that last quest marked as "reserved for version control" for?**
-- That quest has scripts attached that update the value of the global variable that is used to advertise the version of Plugin Resources that is installed. [[Please see this page for more info.|Plugin Resources: Version Control]]
+**What are those last two quests marked as "reserved for version control" for?**
+- Those quests have scripts attached that update the value of the global variable that is used to advertise the version of Plugin Resources that is installed. [[Please see this page for more info.|Plugin Resources: Version Control]]
 
 | Editor ID     | Version | Available? | Mods using this record                         |
 |---------------|---------|------------|------------------------------------------------|
@@ -45,4 +45,5 @@ Here is an explanation of the columns:
 | XJPRQuest0018 | 1.001   | Yes        |                                                |
 | XJPRQuest0019 | 1.001   | Yes        |                                                |
 | XJPRQuest0020 | 1.001   | Yes        |                                                |
-| XJPRVersionQuest |  1.001  |   No    | None, reserved for version control.            |
+| zzzzXJPRaVersionQuest            | 1.001 | No | None, reserved for version control.   |
+| zzzzXJPRVersionQuestRunningQuest | 1.001 | No | None, reserved for version control.   |
