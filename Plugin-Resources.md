@@ -47,12 +47,12 @@ At the moment, you can use the following records in the ESM without any problems
 | [Book](./Plugin-Resources:-Book)                                 | [Hair](./Plugin-Resources:-Hair)                  | [Soul Gem](./Plugin-Resources:-Soul-Gem)          |
 | [Class](./Plugin-Resources:-Class)                               | [Ingredient](./Plugin-Resources:-Ingredient)      | [Sound](./Plugin-Resources:-Sound)                |
 | [Climate](./Plugin-Resources:-Climate)                           | [Key](./Plugin-Resources:-Key)                    | [Spell](./Plugin-Resources:-Spell)                |
-| [Clothing](./Plugin-Resources:-Clothing)                         | [Light](./Plugin-Resources:-Light)                | [Static](./Plugin-Resources:-Static)              |
-| [Combat Style](./Plugin-Resources:-Combat-Style)                 | [Load Screen](./Plugin-Resources:-Load-Screen)    | [Subspace](./Plugin-Resources:-Subspace)          |
-| [Container](./Plugin-Resources:-Container)                       | [Landscape Texture](./Plugin-Resources:-Landscape-Texture) | [Tree](./Plugin-Resources:-Tree)         |
-| [Creature](./Plugin-Resources:-Creature)                         | [Leveled Creature](./Plugin-Resources:-Leveled-Creature) | [Water](./Plugin-Resources:-Water)         |
-| [Door](./Plugin-Resources:-Door)                                 | [Leveled Item](./Plugin-Resources:-Leveled-Item)  | [Weapon](./Plugin-Resources:-Weapon)              |
-| [Effect Shader](./Plugin-Resources:-Effect-Shader)               | [Leveled Spell](./Plugin-Resources:-Leveled-Spell) | [Weather](./Plugin-Resources:-Weather)           |
+| [Clothing](./Plugin-Resources:-Clothing)                         | [Landscape Texture](./Plugin-Resources:-Landscape-Texture)       | [Static](./Plugin-Resources:-Static)              |
+| [Combat Style](./Plugin-Resources:-Combat-Style)                 | [Leveled Creature](./Plugin-Resources:-Leveled-Creature)    | [Subspace](./Plugin-Resources:-Subspace)          |
+| [Container](./Plugin-Resources:-Container)                       | [Leveled Item](./Plugin-Resources:-Leveled-Item) | [Tree](./Plugin-Resources:-Tree)         |
+| [Creature](./Plugin-Resources:-Creature)                         | [Leveled Spell](./Plugin-Resources:-Leveled-Spell) | [Water](./Plugin-Resources:-Water)         |
+| [Door](./Plugin-Resources:-Door)                                 | [Light](./Plugin-Resources:-Light)  | [Weapon](./Plugin-Resources:-Weapon)              |
+| [Effect Shader](./Plugin-Resources:-Effect-Shader)               | [Load Screen](./Plugin-Resources:-Load-Screen) | [Weather](./Plugin-Resources:-Weather)           |
 | [Enchantment](./Plugin-Resources:-Enchantment)                   | [Misc. Item](./Plugin-Resources:-Misc-Item)       | |
 
 The following are also provided, but there are some caveats:
