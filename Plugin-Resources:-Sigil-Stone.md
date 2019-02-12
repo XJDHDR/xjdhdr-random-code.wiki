@@ -1,11 +1,11 @@
 Hello reader!
 
-This table is used to show which records in my mod "[[Plugin Resources]]" are available for modders to use and which are taken. To claim a record for your mod, you simply have to edit the entry for a record to mark it as taken by your mod. First one to edit the record gets it.
+This table is used to show which records in my mod "[Plugin Resources](../Plugin Resources)" are available for modders to use and which are taken. To claim a record for your mod, you simply have to edit the entry for a record to mark it as taken by your mod. First one to edit the record gets it.
 
 If you are new to wiki editing and want to claim a record:
 
 1. Login with your Github account. If you don't have one, create one.
-2. Click on the “Edit” button next to the green “New Page” button.
+2. Click on the “Edit” button next to the green “New Page” button in the top right hand corner of this page.
 3. After that, look for the entries for the record(s) you want to claim, making sure that the last two columns to the right of each record are “Yes” and empty, respectively.
 4. After that, replace the word “Yes” on each record you want to claim with “No”.
 5. Then, in the blank area next to the “No” you just added, copy-paste all the text in step 6, replacing the angle brackets (**<>**) and everything between them with the relevant information (again, remove the angle brackets as well).
