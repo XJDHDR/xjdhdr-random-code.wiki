@@ -81,4 +81,5 @@ Here is an explanation of the columns:
 | zzzzXJPRVersionScript | 1.001 |  No   | None, reserved for version control.            |
 | zzzzXJPRVersionFunction | 1.001 | No  | None, reserved for version control.            |
 | zzzzXJPRVersionQuestRunningScript | 1.001 | No | None, reserved for version control.   |
-| zzzzXjPrRemoveAllItemsFromPlayerFunctionScript | 1.001 | No | None, reserved for item removal function. |
+| zzzzXjPrRemoveAllItems | 1.001 | No | None, reserved for item removal function. |
+| FromPlayerFunctionScript |  |  |  |
