@@ -26,7 +26,7 @@ Here is an explanation of the columns:
 **What is that last script marked as "reserved for item removal function" for?**
 - This script provides a function that modders can use to remove every single item that an NPC or container is carrying. That said, it is mostly useful for doing so to the Player Character. [[Please see this page for more info.|Plugin Resources: Player Empty Inventory Function]]
 
-| Editor ID      | Version | Available? | Mods using this record                         |
+| Editor ID      | Ver     | Free       | Mods using this record                         |
 |----------------|---------|------------|------------------------------------------------|
 | XJPRScript0001 | 1.000   | No         | - **Permanent Effects from Quest Items fix.esp** in [Permanent Effect from Quest Items fix](http://www.nexusmods.com/oblivion/mods/25895/)  by XJDHDR <br> - **Permanent Effects from Quest Items fix - SI.esp** in [Permanent Effect from Quest Items fix](http://www.nexusmods.com/oblivion/mods/25895/) by XJDHDR  |
 | XJPRScript0002 | 1.000   | No         | - **Permanent Effects from Quest Items fix.esp** in [Permanent Effect from Quest Items fix](http://www.nexusmods.com/oblivion/mods/25895/)  by XJDHDR <br> - **Permanent Effects from Quest Items fix - SI.esp** in [Permanent Effect from Quest Items fix](http://www.nexusmods.com/oblivion/mods/25895/) by XJDHDR  |
