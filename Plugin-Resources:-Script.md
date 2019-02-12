@@ -80,6 +80,7 @@ Here is an explanation of the columns:
 | XJPRScript0050 | 1.001   | Yes        |                                                |
 | zzzzXJPRVersionScript | 1.001 |  No   | None, reserved for version control.            |
 | zzzzXJPRVersionFunction | 1.001 | No  | None, reserved for version control.            |
-| zzzzXJPRVersionQuestRunningScript | 1.001 | No | None, reserved for version control.   |
-| zzzzXjPrRemoveAllItems | 1.001 | No | None, reserved for item removal function. |
+| zzzzXJPRVersionQuest | 1.001 | No     | None, reserved for version control.            |
+| RunningScript        |  |  |  |
+| zzzzXjPrRemoveAllItems | 1.001 | No | None, reserved for item removal function.        |
 | FromPlayerFunctionScript |  |  |  |
