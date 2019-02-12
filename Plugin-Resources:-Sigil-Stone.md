@@ -1,6 +1,6 @@
 Hello reader!
 
-This table is used to show which records in my mod "[Plugin Resources](../Plugin Resources)" are available for modders to use and which are taken. To claim a record for your mod, you simply have to edit the entry for a record to mark it as taken by your mod. First one to edit the record gets it.
+This table is used to show which records in my mod "[Plugin Resources](./Plugin Resources)" are available for modders to use and which are taken. To claim a record for your mod, you simply have to edit the entry for a record to mark it as taken by your mod. First one to edit the record gets it.
 
 If you are new to wiki editing and want to claim a record:
 
