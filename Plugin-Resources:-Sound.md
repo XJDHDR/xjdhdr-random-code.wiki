@@ -20,7 +20,7 @@ Here is an explanation of the columns:
 - **Available?**: Whether or not this record has been claimed. Modders claiming a record have to change the Yes on their chosen record to a No and add details of their mod to the next column.
 - **Mods using this record**: Lists the name of the plugin and mod that uses this record. Unclaimed records will have nothing in this column.
 
-| Editor ID     | Version | Available? | Mods using this record |
+| Editor ID     | Ver     | Free       | Mods using this record |
 |---------------|---------|------------|------------------------|
 | XJPRSound0001 | 1.000   | No         | - **PlaySpecial.esp** in [Play Special Music Mergable](http://tesnexus.com/downloads/file.php?id=37983) by Asesino and XJDHDR  |
 | XJPRSound0002 | 1.000   | No         | - **PlaySpecial.esp** in [Play Special Music Mergable](http://tesnexus.com/downloads/file.php?id=37983) by Asesino and XJDHDR  |
