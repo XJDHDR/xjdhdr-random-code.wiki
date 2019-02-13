@@ -4,8 +4,8 @@ This table is used to show which records in my mod "[[Plugin Resources]]" are av
 
 If you are new to wiki editing and want to claim a record:
 
-1. Login with your Github account. If you don't have one, [create one](https://github.com/join).
-2. Click on the “Edit” button next to the green “New Page” button.
+1. Login with your Github account. If you don't have one, create one.
+2. Click on the “Edit” button next to the green “New Page” button in the top right hand corner of this page.
 3. After that, look for the entries for the record(s) you want to claim, making sure that the last two columns to the right of each record are “Yes” and empty, respectively.
 4. After that, replace the word “Yes” on each record you want to claim with “No”.
 5. Then, in the blank area next to the “No” you just added, copy-paste all the text in step 6, replacing the angle brackets (**<>**) and everything between them with the relevant information (again, remove the angle brackets as well).
@@ -23,7 +23,7 @@ Here is an explanation of the columns:
 **What is that last class marked as "used to fix a quirk in the Construction Set" for?**
 - There is a quirk in the CS where if you open a NPC record that doesn't have a Class selected then click on "OK", that creates a dirty edit in your plugin. This junk class is selected for all of my blank NPC records to prevent this.
 
-| Editor ID      | Version | Available? | Mods using this record                              |
+| Editor ID      | Ver     | Free       | Mods using this record |
 |----------------|---------|------------|-----------------------------------------------------|
 | XJPRClass0001  | 1.001   | Yes        |                                                     |
 | XJPRClass0002  | 1.001   | Yes        |                                                     |
