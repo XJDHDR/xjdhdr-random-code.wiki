@@ -1,72 +1,72 @@
 ##  Table of Contents
-- [description (string16)](#description--string16-)
-- [universeSimulatorNewEventFrequency (float)](#universesimulatorneweventfrequency--float-)
-- [universeSimulatorMaxEventCount (float)](#universesimulatormaxeventcount--float-)
-- [universeSimulatorArtifactFrequency (float)](#universesimulatorartifactfrequency--float-)
-- [universeSimulatorArtifactMinTime (float)](#universesimulatorartifactmintime--float-)
-- [universeSimulatorMaxArtifactsPerPlanet (int32)](#universesimulatormaxartifactsperplanet--int32-)
-- [universeSimulatorGenericPressureFrequency (float)](#universesimulatorgenericpressurefrequency--float-)
-- [universeSimulatorPirateRaidMinTime (float)](#universesimulatorpirateraidmintime--float-)
-- [universeSimulatorPirateRaidFrequency (float)](#universesimulatorpirateraidfrequency--float-)
-- [universeSimulatorPirateRaidDefendedRatio (int32)](#universesimulatorpirateraiddefendedratio--int32-)
-- [universeSimulatorWarAttackMinTime (float)](#universesimulatorwarattackmintime--float-)
-- [universeSimulatorWarAttackFrequency (float)](#universesimulatorwarattackfrequency--float-)
-- [universeSimulatorgrobTeaseAttackFrequency (float)](#universesimulatorgrobteaseattackfrequency--float-)
-- [universeSimulatorgrobTeaseAttackMinTime (float)](#universesimulatorgrobteaseattackmintime--float-)
-- [universeSimulatorgrobWarAttackFreqExtremelyAware (float)](#universesimulatorgrobwarattackfreqextremelyaware--float-)
-- [universeSimulatorgrobWarAttackFreqVeryAware (float)](#universesimulatorgrobwarattackfreqveryaware--float-)
-- [universeSimulatorgrobWarAttackFreqAware (float)](#universesimulatorgrobwarattackfreqaware--float-)
-- [universeSimulatorgrobWarAttackMinTime (float)](#universesimulatorgrobwarattackmintime--float-)
-- [universeSimulatorPirateRaidAllyFrequency (float)](#universesimulatorpirateraidallyfrequency--float-)
-- [universeSimulatorPirateRaidAllyMinTime (float)](#universesimulatorpirateraidallymintime--float-)
-- [universeSimulatorPirateRaidPlunderFrequency (float)](#universesimulatorpirateraidplunderfrequency--float-)
-- [universeSimulatorPirateRaidPlunderMinTime (float)](#universesimulatorpirateraidplundermintime--float-)
-- [nearbyEmpiresSearchRadius (float)](#nearbyempiressearchradius--float-)
-- [universeSimulatorBiosphereCollapseTime (float)](#universesimulatorbiospherecollapsetime--float-)
-- [universeSimulatorBiosphereCollapseFrequency (float)](#universesimulatorbiospherecollapsefrequency--float-)
-- [universeSimulatorMinTimeBetweenDisasters (int32)](#universesimulatormintimebetweendisasters--int32-)
-- [universeSimulatorMinTimeAfterColonyPlacement (int32)](#universesimulatormintimeaftercolonyplacement--int32-)
-- [grobShockDuration (float)](#grobshockduration--float-)
-- [grobThresholdNotAware (float)](#grobthresholdnotaware--float-)
-- [grobThresholdAware (float)](#grobthresholdaware--float-)
-- [grobThresholdVeryAware (float)](#grobthresholdveryaware--float-)
-- [grobThresholdExtremelyAware (float)](#grobthresholdextremelyaware--float-)
-- [grobAwarenessDecayRate (float)](#grobawarenessdecayrate--float-)
-- [grobAwarenessAdjustmentAngeredgrob (float)](#grobawarenessadjustmentangeredgrob--float-)
-- [grobAwarenessAdjustmentVisitedgrobPlanet (float)](#grobawarenessadjustmentvisitedgrobplanet--float-)
-- [grobAwarenessAdjustmentVisitedgrobStar (float)](#grobawarenessadjustmentvisitedgrobstar--float-)
-- [grobAwarenessAdjustmentVisitedStarNeargrob (float)](#grobawarenessadjustmentvisitedstarneargrob--float-)
-- [grobAwarenessAdjustmentEnteredgrobStar (float)](#grobawarenessadjustmententeredgrobstar--float-)
-- [grobAwarenessAdjustmentAttackedgrobUFO (float)](#grobawarenessadjustmentattackedgrobufo--float-)
-- [grobAwarenessCap (float)](#grobawarenesscap--float-)
-- [grobDetectionRadius (float)](#grobdetectionradius--float-)
-- [grobDelayBetweenHighAwarenessUpdates (float)](#grobdelaybetweenhighawarenessupdates--float-)
-- [universeSimulatorHappinessDisasterMinTime (float)](#universesimulatorhappinessdisastermintime--float-)
-- [universeSimulatorHappinessDisasterFrequency (float)](#universesimulatorhappinessdisasterfrequency--float-)
-- [loyaltyBoosterTimeBonusFactor (float)](#loyaltyboostertimebonusfactor--float-)
-- [bioStabilizerInfectionTimeBonusFactor (float)](#biostabilizerinfectiontimebonusfactor--float-)
-- [bioStabilizerCollapseTimeBonusFactor (float)](#biostabilizercollapsetimebonusfactor--float-)
-- [uberTurretProtectionFactor (float)](#uberturretprotectionfactor--float-)
-- [universeSimBuildingsForTargetingHomePlanet (int32)](#universesimbuildingsfortargetinghomeplanet--int32-)
-- [empireDetectionRadius (float)](#empiredetectionradius--float-)
-- [empireAwarenessDecayRate (float)](#empireawarenessdecayrate--float-)
-- [empireAwarenessCap (float)](#empireawarenesscap--float-)
-- [empireThresholdExtremelyAware (float)](#empirethresholdextremelyaware--float-)
-- [empireThresholdVeryAware (float)](#empirethresholdveryaware--float-)
-- [empireThresholdAware (float)](#empirethresholdaware--float-)
-- [empireThresholdNotAware (float)](#empirethresholdnotaware--float-)
-- [empireAwarenessAdjustmentVisitedStarNearEmpire (float)](#empireawarenessadjustmentvisitedstarnearempire--float-)
-- [empireAwarenessAdjustmentAttackedEmpireUFO (float)](#empireawarenessadjustmentattackedempireufo--float-)
-- [empireAwarenessAdjustmentEnteredEmpireStar (float)](#empireawarenessadjustmententeredempirestar--float-)
-- [empireAwarenessAdjustmentVisitedEmpireStar (float)](#empireawarenessadjustmentvisitedempirestar--float-)
-- [empireAwarenessAdjustmentVisitedEmpirePlanet (float)](#empireawarenessadjustmentvisitedempireplanet--float-)
-- [empireAwarenessAdjustmentAngeredEmpire (float)](#empireawarenessadjustmentangeredempire--float-)
-- [empireAwarenessAdjustmentPlacedColony (float)](#empireawarenessadjustmentplacedcolony--float-)
-- [galaxyInterceptRange (float)](#galaxyinterceptrange--float-)
-- [galaxyInterceptFireRange (float)](#galaxyinterceptfirerange--float-)
-- [galaxyInterceptDamage (float)](#galaxyinterceptdamage--float-)
-- [recentDeathConversationDuration (float)](#recentdeathconversationduration--float-)
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+* [[description (string16)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#description string16]]
+* [[universeSimulatorNewEventFrequency (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorNewEventFrequency float]]
+* [[universeSimulatorMaxEventCount (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorMaxEventCount float]]
+* [[universeSimulatorArtifactFrequency (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorArtifactFrequency float]]
+* [[universeSimulatorArtifactMinTime (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorArtifactMinTime float]]
+* [[universeSimulatorMaxArtifactsPerPlanet (int32)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorMaxArtifactsPerPlanet int32]]
+* [[universeSimulatorGenericPressureFrequency (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorGenericPressureFrequency float]]
+* [[universeSimulatorPirateRaidMinTime (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorPirateRaidMinTime float]]
+* [[universeSimulatorPirateRaidFrequency (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorPirateRaidFrequency float]]
+* [[universeSimulatorPirateRaidDefendedRatio (int32)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorPirateRaidDefendedRatio int32]]
+* [[universeSimulatorWarAttackMinTime (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorWarAttackMinTime float]]
+* [[universeSimulatorWarAttackFrequency (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorWarAttackFrequency float]]
+* [[universeSimulatorgrobTeaseAttackFrequency (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorgrobTeaseAttackFrequency float]]
+* [[universeSimulatorgrobTeaseAttackMinTime (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorgrobTeaseAttackMinTime float]]
+* [[universeSimulatorgrobWarAttackFreqExtremelyAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorgrobWarAttackFreqExtremelyAware float]]
+* [[universeSimulatorgrobWarAttackFreqVeryAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorgrobWarAttackFreqVeryAware float]]
+* [[universeSimulatorgrobWarAttackFreqAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorgrobWarAttackFreqAware float]]
+* [[universeSimulatorgrobWarAttackMinTime (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorgrobWarAttackMinTime float]]
+* [[universeSimulatorPirateRaidAllyFrequency (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorPirateRaidAllyFrequency float]]
+* [[universeSimulatorPirateRaidAllyMinTime (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorPirateRaidAllyMinTime float]]
+* [[universeSimulatorPirateRaidPlunderFrequency (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorPirateRaidPlunderFrequency float]]
+* [[universeSimulatorPirateRaidPlunderMinTime (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorPirateRaidPlunderMinTime float]]
+* [[nearbyEmpiresSearchRadius (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#nearbyEmpiresSearchRadius float]]
+* [[universeSimulatorBiosphereCollapseTime (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorBiosphereCollapseTime float]]
+* [[universeSimulatorBiosphereCollapseFrequency (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorBiosphereCollapseFrequency float]]
+* [[universeSimulatorMinTimeBetweenDisasters (int32)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorMinTimeBetweenDisasters int32]]
+* [[universeSimulatorMinTimeAfterColonyPlacement (int32)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorMinTimeAfterColonyPlacement int32]]
+* [[grobShockDuration (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobShockDuration float]]
+* [[grobThresholdNotAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobThresholdNotAware float]]
+* [[grobThresholdAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobThresholdAware float]]
+* [[grobThresholdVeryAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobThresholdVeryAware float]]
+* [[grobThresholdExtremelyAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobThresholdExtremelyAware float]]
+* [[grobAwarenessDecayRate (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobAwarenessDecayRate float]]
+* [[grobAwarenessAdjustmentAngeredgrob (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobAwarenessAdjustmentAngeredgrob float]]
+* [[grobAwarenessAdjustmentVisitedgrobPlanet (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobAwarenessAdjustmentVisitedgrobPlanet float]]
+* [[grobAwarenessAdjustmentVisitedgrobStar (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobAwarenessAdjustmentVisitedgrobStar float]]
+* [[grobAwarenessAdjustmentVisitedStarNeargrob (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobAwarenessAdjustmentVisitedStarNeargrob float]]
+* [[grobAwarenessAdjustmentEnteredgrobStar (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobAwarenessAdjustmentEnteredgrobStar float]]
+* [[grobAwarenessAdjustmentAttackedgrobUFO (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobAwarenessAdjustmentAttackedgrobUFO float]]
+* [[grobAwarenessCap (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobAwarenessCap float]]
+* [[grobDetectionRadius (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobDetectionRadius float]]
+* [[grobDelayBetweenHighAwarenessUpdates (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#grobDelayBetweenHighAwarenessUpdates float]]
+* [[universeSimulatorHappinessDisasterMinTime (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorHappinessDisasterMinTime float]]
+* [[universeSimulatorHappinessDisasterFrequency (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorHappinessDisasterFrequency float]]
+* [[loyaltyBoosterTimeBonusFactor (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#loyaltyBoosterTimeBonusFactor float]]
+* [[bioStabilizerInfectionTimeBonusFactor (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#bioStabilizerInfectionTimeBonusFactor float]]
+* [[bioStabilizerCollapseTimeBonusFactor (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#bioStabilizerCollapseTimeBonusFactor float]]
+* [[uberTurretProtectionFactor (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#uberTurretProtectionFactor float]]
+* [[universeSimBuildingsForTargetingHomePlanet (int32)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimBuildingsForTargetingHomePlanet int32]]
+* [[empireDetectionRadius (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireDetectionRadius float]]
+* [[empireAwarenessDecayRate (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireAwarenessDecayRate float]]
+* [[empireAwarenessCap (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireAwarenessCap float]]
+* [[empireThresholdExtremelyAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireThresholdExtremelyAware float]]
+* [[empireThresholdVeryAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireThresholdVeryAware float]]
+* [[empireThresholdAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireThresholdAware float]]
+* [[empireThresholdNotAware (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireThresholdNotAware float]]
+* [[empireAwarenessAdjustmentVisitedStarNearEmpire (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireAwarenessAdjustmentVisitedStarNearEmpire float]]
+* [[empireAwarenessAdjustmentAttackedEmpireUFO (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireAwarenessAdjustmentAttackedEmpireUFO float]]
+* [[empireAwarenessAdjustmentEnteredEmpireStar (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireAwarenessAdjustmentEnteredEmpireStar float]]
+* [[empireAwarenessAdjustmentVisitedEmpireStar (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireAwarenessAdjustmentVisitedEmpireStar float]]
+* [[empireAwarenessAdjustmentVisitedEmpirePlanet (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireAwarenessAdjustmentVisitedEmpirePlanet float]]
+* [[empireAwarenessAdjustmentAngeredEmpire (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireAwarenessAdjustmentAngeredEmpire float]]
+* [[empireAwarenessAdjustmentPlacedColony (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#empireAwarenessAdjustmentPlacedColony float]]
+* [[galaxyInterceptRange (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#galaxyInterceptRange float]]
+* [[galaxyInterceptFireRange (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#galaxyInterceptFireRange float]]
+* [[galaxyInterceptDamage (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#galaxyInterceptDamage float]]
+* [[recentDeathConversationDuration (float)|Spore modding: Spore_Game and PatchData: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#recentDeathConversationDuration float]]
+
 ***
 
 ### description (string16)
