@@ -74,7 +74,7 @@
 * --add description--
 
 ### universeSimulatorNewEventFrequency (float)
-* Default = 5
+* Default = 120
 * --add description--
 
 ### universeSimulatorMaxEventCount (float)
@@ -98,7 +98,7 @@
 * --add description--
 
 ### universeSimulatorPirateRaidMinTime (float)
-* Default = 5
+* Default = 600
 * --add description--
 
 ### universeSimulatorPirateRaidFrequency (float)
