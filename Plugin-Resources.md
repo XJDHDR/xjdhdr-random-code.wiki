@@ -1,9 +1,13 @@
-- Mod name - Plugin Resources
-- Latest version - 1.000
-- Last updated - 21 March 2011
-- Download location - [http://www.nexusmods.com/oblivion/mods/37684](http://www.nexusmods.com/oblivion/mods/37684)
-- [Nexus Mods comments thread](https://forums.nexusmods.com/index.php?showtopic=315680)
-- [Bethesda forums topic](http://forums.bethsoft.com/index.php?/topic/1174969-relzplugin-resources/)
+* Mod name - Plugin Resources
+* Latest version - 1.001
+* Last updated - 16 February 2019
+* 
+* Download location - Nexus Mods: Direct Link: [http://www.nexusmods.com/oblivion/mods/37684](http://www.nexusmods.com/oblivion/mods/37684)
+* Download location - Nexus Mods: Ad-supported interstitial link: [http://lopoteam.com/3050662/plugin-resources---nexus-mods](http://lopoteam.com/3050662/plugin-resources---nexus-mods)
+* 
+* Discussion thread: Bethesda.net: [https://bethesda.net/community/topic/323002/relz-plugin-resources](https://bethesda.net/community/topic/323002/relz-plugin-resources)
+* Discussion thread: AFK mods: [https://www.afkmods.com/index.php?/topic/5420-relz-plugin-resources/](https://www.afkmods.com/index.php?/topic/5420-relz-plugin-resources/)
+* Discussion thread: The Assimilation Lab: [http://www.theassimilationlab.com/forums/topic/16661-relz-plugin-resources/](http://www.theassimilationlab.com/forums/topic/16661-relz-plugin-resources/)- Download location - [http://www.nexusmods.com/oblivion/mods/37684](http://www.nexusmods.com/oblivion/mods/37684)
 
 Description
 ===========
@@ -88,8 +92,18 @@ Simply send me a message requesting some more and I will release an updated ESM 
 
 History
 =======
+1.001, 2019/02/16
+* Reworked the blank Global Variables to provide a way for a mod to get Plugin Resource's version (XJPRaVersionVar will contain the version number as displayed in the documentation).
+* Added a function that can remove every single item from a container's inventory (zzzzXJPRRemoveAllItemsFromPlayerFunctionScript).
+* Added a container (XjPRTempSafeTransferContainer) that can be used for temporary item storage (particularly useful for preventing duplicated items: https://cs.elderscrolls.com/index.php?title=Common_Mistakes#Avoid_Using_DuplicateAllItems_on_a_Companion )
+* Fixed the blank NPC records to no longer create a dirty edit in some circumstances.
+* Added 5 blank animated objects (XJPRAnimObject0001 - 05).
+* Added 5 blank classes (XJPRClass0001 - 05).
+* Added 10 blank quests (XJPRQuest0011 - 020)
+* Added 30 blank scripts (zzzXJPRScript0021 - 050)
 
-1.000, 2011/03/21 - Initial release.
+1.000, 2011/03/21
+* Initial release.
 
 
 Incompatibility
@@ -110,7 +124,7 @@ Credits
 
 My thanks goes to:
 
-- God for creating us all.
-- Bethesda for creating Oblivion.
-- Nexus Mods for the a one-stop-shop resource for authors and players.
-- LHammonds for the Readme Generator this readme was based on.
+* God for creating us all.
+* Bethesda for creating Oblivion.
+* Nexus Mods for the a one-stop-shop resource for authors and players.
+* LHammonds for the Readme Generator this readme was based on.
