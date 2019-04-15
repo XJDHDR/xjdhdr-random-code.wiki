@@ -341,3 +341,6 @@ I do not guarantee the accuracy of any information on this page. In many cases, 
 
 On a side note, I want to thank Boffinbox for pointing me to this file and their tutorial:
 [https://violetguard.wordpress.com/2013/12/06/removing-pirates-and-ecodisasters-from-spore-2014/comment-page-1/](https://violetguard.wordpress.com/2013/12/06/removing-pirates-and-ecodisasters-from-spore-2014/comment-page-1/)
+
+-----
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
