@@ -69,9 +69,11 @@
 
 ***
 
+I do not guarantee the accuracy of any information on this page. In many cases, I have performed either minimal or no testing of the setting's functionality. If you spot any inaccuracies, you are welcome to correct it.
+
 ### description (string16)
 * Default = Universe Simulator Tuning
-* --add description--
+* Appears to be a description of what the settings in this file do. I don't believe it has any effect in game.
 
 ### universeSimulatorNewEventFrequency (float)
 * Default = 120
@@ -79,7 +81,7 @@
 
 ### universeSimulatorMaxEventCount (float)
 * Default = 100
-* --add description--
+* The name suggests that this would place a cap on the number of events that can exist simultaneously. However, my testing showed that this is not the case. I tried setting it to 2 but events continued appearing after I already had 2. 
 
 ### universeSimulatorArtifactFrequency (float)
 * Default = 180
@@ -336,3 +338,6 @@
 ### recentDeathConversationDuration (float)
 * Default = 120
 * --add description--
+
+On a side note, I want to thank Boffinbox for pointing me to this file and their tutorial:
+[https://violetguard.wordpress.com/2013/12/06/removing-pirates-and-ecodisasters-from-spore-2014/comment-page-1/](https://violetguard.wordpress.com/2013/12/06/removing-pirates-and-ecodisasters-from-spore-2014/comment-page-1/)
