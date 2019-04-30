@@ -68,7 +68,6 @@
 * [[recentDeathConversationDuration (float)|Spore modding: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#recentDeathConversationDuration float]]
 
 ***
-temp edit
 
 I do not guarantee the accuracy of any information on this page. In many cases, I have performed either minimal or no testing of the setting's functionality. If you spot any inaccuracies, you are welcome to correct it.
 
