@@ -1,6 +1,8 @@
-This page is used to catalogue all the info I have found about the moddable files Spore uses. You are free to contribute to any of the wiki pages here. You just need a GitHub account. 
+This page is used to catalogue all the info I have found about the moddable files Spore uses. You are free to contribute to any of the wiki pages here. You just need a GitHub or Bitbucket account (depending on which wiki you are viewing). 
 
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />The contents of this page as well as every page on this wiki with the "Spore modding:" prefix is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+[![Creative Commons Licence](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)](http://creativecommons.org/licenses/by-sa/4.0/)
+
+The contents of this page as well as every page on this wiki with the "Spore modding:" prefix is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 ***
 
 ### Spore_Game and PatchData
