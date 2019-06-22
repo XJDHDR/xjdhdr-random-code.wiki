@@ -2,7 +2,7 @@ This page is used to catalogue all the info I have found about the moddable file
 
 [![Creative Commons Licence](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)](http://creativecommons.org/licenses/by-sa/4.0/)
 
-The contents of this page as well as every page on this wiki with the "Spore modding:" prefix is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+This work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
 ***
 
 ### Spore_Game and PatchData
