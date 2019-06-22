@@ -6,7 +6,7 @@ The contents of this page as well as every page on this wiki with the "Spore mod
 ***
 
 ### Spore_Game and PatchData
-* [SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop](../Spore-modding:-SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop) (space - random events)
-* [SP-PROP-00B1B104-74D2735B-4C66E1E4.prop](../Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1E4.prop) (space - planet property - unknown (medium/warm?) )
-* [SP-PROP-00B1B104-74D2735B-4C66E1EC.prop](../Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1EC.prop) (space - planet property - unknown (large/hot?) )
-* [SP-PROP-00B1B104-74D2735B-4C66E1EE.prop](../Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1EE.prop) (space - planet property - unknown (small/cold?) )
+* [SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop](./Spore-modding:-SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop) (space - random events)
+* [SP-PROP-00B1B104-74D2735B-4C66E1E4.prop](./Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1E4.prop) (space - planet property - unknown (medium/warm?) )
+* [SP-PROP-00B1B104-74D2735B-4C66E1EC.prop](./Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1EC.prop) (space - planet property - unknown (large/hot?) )
+* [SP-PROP-00B1B104-74D2735B-4C66E1EE.prop](./Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1EE.prop) (space - planet property - unknown (small/cold?) )
