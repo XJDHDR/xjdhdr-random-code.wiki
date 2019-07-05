@@ -1,5 +1,5 @@
 ##  Table of Contents
-* [description (string16)](./Spore modding: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#description string16)
+* [description (string16)](#description string16)
 * [universeSimulatorNewEventFrequency (float)](./Spore modding: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorNewEventFrequency float)
 * [universeSimulatorMaxEventCount (float)](./Spore modding: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorMaxEventCount float)
 * [universeSimulatorArtifactFrequency (float)](./Spore modding: SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop#universeSimulatorArtifactFrequency float)
