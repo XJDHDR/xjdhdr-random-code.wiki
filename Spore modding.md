@@ -17,11 +17,15 @@ Note: GitHub and GitLab don't currently support the `[TOC]` tag. You will not se
 
 [TOC]
 ***
-# Complete pages #
-# Incomplete pages #
-1. ## Spore_Game and PatchData ##
-* #### [SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop](./Spore-modding:-SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop) (space - random events) ####
-* #### [SP-PROP-00B1B104-74D2735B-4C66E1E4.prop](./Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1E4.prop) (space - planet property - unknown (medium/warm?) ) ####
-* #### [SP-PROP-00B1B104-74D2735B-4C66E1EC.prop](./Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1EC.prop) (space - planet property - unknown (large/hot?) ) ####
-* #### [SP-PROP-00B1B104-74D2735B-4C66E1EE.prop](./Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1EE.prop) (space - planet property - unknown (small/cold?) ) ####
-# Untouched pages #
+## Complete pages ##
+
+## Incomplete pages ##
+
+#### Spore_Game and PatchData ####
+
+###### [SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop](./Spore-modding:-SP-PROP-00B1B104-02AE0C7E-3E9793B5.prop) (space - random events) ######
+###### [SP-PROP-00B1B104-74D2735B-4C66E1E4.prop](./Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1E4.prop) (space - planet property - unknown (medium/warm?) ) ######
+###### [SP-PROP-00B1B104-74D2735B-4C66E1EC.prop](./Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1EC.prop) (space - planet property - unknown (large/hot?) ) ######
+###### [SP-PROP-00B1B104-74D2735B-4C66E1EE.prop](./Spore-modding:-SP-PROP-00B1B104-74D2735B-4C66E1EE.prop) (space - planet property - unknown (small/cold?) ) ######
+
+## Untouched pages ##
