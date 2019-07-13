@@ -1,9 +1,9 @@
 This page is used to catalogue all the info I have found about the moddable files Spore uses. This wiki can be found in the following locations:
 
-* Bitbucket: [https://bitbucket.org/XJDHDR/xjdhdr-random-code/wiki/Spore modding](https://bitbucket.org/XJDHDR/xjdhdr-random-code/wiki/Spore modding)
+* Bitbucket: [https://bitbucket.org/XJDHDR/xjdhdr-random-code/wiki/Spore modding](https://bitbucket.org/XJDHDR/xjdhdr-random-code/wiki/Spore%20modding)
 * SourceForge: [https://sourceforge.net/p/xjdhdr-random-code/wiki/Spore modding/](https://sourceforge.net/p/xjdhdr-random-code/wiki/Spore%20modding/)
-* GitHub: [https://github.com/XJDHDR/xjdhdr-random-code/wiki/Spore modding](https://github.com/XJDHDR/xjdhdr-random-code/wiki/Spore modding)
-* GitLab (read only): [https://gitlab.com/XJDHDR/xjdhdr-random-code/wikis/Spore modding](https://gitlab.com/XJDHDR/xjdhdr-random-code/wikis/Spore modding)
+* GitHub: [https://github.com/XJDHDR/xjdhdr-random-code/wiki/Spore modding](https://github.com/XJDHDR/xjdhdr-random-code/wiki/Spore%20modding)
+* GitLab (read only): [https://gitlab.com/XJDHDR/xjdhdr-random-code/wikis/Spore modding](https://gitlab.com/XJDHDR/xjdhdr-random-code/wikis/Spore%20modding)
 
 You are free to contribute to any of the wiki pages here. You just need a Bitbucket, SourceForge or GitHub account. 
 ***
