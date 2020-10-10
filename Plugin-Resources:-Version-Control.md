@@ -25,9 +25,13 @@ EndIf
 ````
 * This can be used in a quest stage or dialogue script as well. I recommend that you use a greater than or less than test rather than testing if the version is equal or not equal to a specific number. You could also use this variable in other places such as a dialogue topic, AI package, etc.
 
-**Can't I just use the _GetPluginVersion_ function to find this info?**
+**Are there any other ways to find out what version of PR is installed?**
 
-* Possibly, use whichever method works for you.
+* I'm not aware of any straightforward ways. The [IsModLoaded](https://cs.elderscrolls.com/index.php?title=IsModLoaded) function will tell you if PR is installed. After that, you can use the [GetFormFromMod](https://cs.elderscrolls.com/index.php?title=GetFormFromMod) function in conjunction with a record associated with that version and see if it returns a NULL reference. I think checking the global variable is much easier though.
+
+**What about the _GetPluginVersion_ function from OBSE?**
+
+* That function is used to get the version of a OBSE Plugin (EngineBugFixes, for example). It doesn't work with mods. 
 
 **How can I find out what version of PR I require?**
 
